@@ -1,6 +1,14 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <books>
   <book>
+    <author>Dr. Paul Babiak, Robert D. Hare</author>
+    <title>Snakes in Suits</title>
+    <finished>2026.12.30</finished>
+    <isbn>9780062697547</isbn>
+    <pages>416</pages>
+    <openlibrary>https://openlibrary.org/works/OL20934700W</openlibrary>
+  </book>
+  <book>
     <author>Iain M. Banks</author>
     <title>Excession</title>
     <finished>2026.10.11</finished>
